@@ -1,0 +1,11 @@
+primera_id,Pikachu,ELEC,55,40,90
+1,Pikachu,ELEC,alto,40,90
+2,Charmander,TIPO_INEXISTENTE,60,45,100
+
+3,Squirtle,AGUA,48
+3,Bulbasaur,PLAN,49,49,45
+4,Bulbasaur,PLANTA,49,49,45,campo_extra
+5;Jigglypuff;ELEC;45;20;20
+2,Charmander,FUEG,52,43,65
+3,Bulbasaur,PLAN,49,49,45
+2,Charmander,FUEG,52,43,65
